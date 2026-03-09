@@ -65,5 +65,8 @@ The dataset is standardized using **z-score normalization** before model trainin
 ```text
 Housing-Classification/
 │
-├── housing_classification.py     # Main project code
+├── part1_calculations.ipynb      # Main project code
+├── HW5_part_2.ipynb              # Main project code
 ├── README.md                     # Project documentation
+├── HW5_part_1.docx               # Project documentation for Part 1
+├── dfp041_HW5_part_1.pdf         # Project documentation for Part 1
